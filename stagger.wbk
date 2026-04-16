@@ -1,0 +1,16 @@
+1
+1
+.ac dec 200 10k 10Meg{return}{return}
+4
+9
+Net-(C1-Pad1)
+V
+9
+Net-(C4-Pad2)
+V
+9
+Net-(C5-Pad1)
+V
+9
+Net-(C7-Pad2)
+V

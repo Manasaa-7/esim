@@ -1,0 +1,34 @@
+.title kicad schematic
+
+r3 gnd net-_c3-pad1_ 1k
+v1 net-_c1-pad2_ gnd  dc 0
+r1 net-_c1-pad1_ net-_c2-pad2_ 18.1k
+c1 net-_c1-pad1_ net-_c1-pad2_ 10n
+q1 net-_c2-pad1_ net-_c1-pad1_ net-_c3-pad1_ bc547
+r2 gnd net-_c1-pad1_ 6.8k
+r5 gnd net-_c4-pad2_ 6.8k
+r6 gnd net-_c6-pad1_ 1k
+c3 net-_c3-pad1_ gnd 100u
+q2 net-_c5-pad1_ net-_c4-pad2_ net-_c6-pad1_ bc547
+c5 net-_c5-pad1_ net-_c5-pad2_ 910p
+v3 net-_c5-pad2_ gnd  dc 1
+r4 net-_c4-pad2_ net-_c5-pad2_ 18.1k
+c7 net-_c5-pad1_ net-_c7-pad2_ 100p
+r7 gnd net-_c7-pad2_ 100k
+l2 net-_c5-pad2_ net-_c5-pad1_ 1m
+c6 net-_c6-pad1_ gnd 100u
+v2 net-_c2-pad2_ gnd  dc 1
+c4 net-_c2-pad1_ net-_c4-pad2_ 100p
+l1 net-_c2-pad2_ net-_c2-pad1_ 1m
+c2 net-_c2-pad1_ net-_c2-pad2_ 1.2n
+.ac dec 400 80k 250k
+
+.ac dec 100 1Hz 1Meg
+
+* Control Statements 
+.control
+run
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+.endc
+.end
